@@ -31,4 +31,10 @@ Este sitio web funciona como mi portafolio personal y fue desarrollado utilizand
 
 ## Sitio web
 
-El enlace de GitHub Pages se agregará aquí.
+[El enlace de GitHub Pages se agregará aquí.](https://massimodelaanexion80-web.github.io/portafolio-web1/)
+
+## Video del proyecto
+
+En el siguiente video muestro el funcionamiento del portafolio y explico brevemente el proceso de desarrollo.
+
+[Ver video del proyecto](https://drive.google.com/file/d/1LfkfbsWxPzJWzU63vDu_gjeSQyeNQyD_/view?usp=sharing)
